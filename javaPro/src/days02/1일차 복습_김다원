@@ -1,0 +1,13 @@
+1. JDK / JRE / JVM 설명
+JDK: 개발하는 환경 + 개발도구들
+JRE: 개발할 수 있게 하는 환경
+JVM: 자바 프로그램을 실행
+2. jdk 설치 확인 방법 2가지
+   1) 설치 폴더 확인  C:\Class\JavaClass
+   2) cmd  >  java - version 확인
+3. 환경변수 설정
+   1) 검색 - 환경변수 검색 후 시스템 속성 진입
+   2) 환경변수 - 시스템 변수 (JAVA_HOME ,C:\Program Files\Java\jdk-11)추가 
+   - 시스템 변수 (path 편집- oracle 자바 확인- 새로 만들기 
+   - %JAVA_HOME%\bin 작성 후 맨 위로 올리기 - 저장 후 종료
+4. 메모장 사용
